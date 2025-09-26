@@ -1,0 +1,83 @@
+.navbar{
+    background-color: coral;
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    padding-right: 20px;
+
+}
+.navbar a{
+    color: black;
+    
+    
+}
+.body{
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+.footer{
+    background-color: coral;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 1px;
+}
+.container{
+    height: auto;
+    color: black;
+    display: flex;
+    padding-left: 70px;
+    padding-top: 50px;
+    flex-wrap: wrap;
+    
+}
+.kolom{
+    height: 300px;
+    width: 250px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    border-radius: 10px;
+    justify-content: center;
+    margin-right: 70px;
+    
+}
+/* Biar gambar produk responsif */
+.kolom img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsif untuk layar kecil (hp) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;   /* menu turun ke bawah */
+    height: auto;            /* biar nggak kaku 70px */
+    padding: 10px;
+  }
+
+  .navbar ul {
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .container {
+    padding: 20px;           /* biar nggak terlalu lebar */
+    justify-content: center; /* produk rata tengah */
+  }
+
+  .kolom {
+    width: 100%;             /* full lebar layar */
+    max-width: 300px;        /* tapi dibatasi biar rapih */
+    margin: 10px auto;       /* tengah di layar */
+  }
+
+  .kolom button {
+    width: 50%;             /* tombol ikut melebar */
+  }
+}
+
